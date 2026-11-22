@@ -1,0 +1,176 @@
+@import url("https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=Crimson+Text:ital,wght@0,400;0,600;1,400&display=swap");
+
+:root {
+  --void-black: #050505;
+  --obsidian: #0c0a0a;
+  --iron-border: #2b0c0c;
+  --bone-white: #e6dfd1;
+  --ash-gray: #8a7f72;
+  --dried-blood: #6e0000;
+  --fresh-blood: #b80000;
+  --crimson-glow: rgba(184, 0, 0, 0.45);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Crimson Text", Georgia, serif;
+  font-size: 1.1rem;
+  color: var(--bone-white);
+  background-color: var(--void-black);
+  background-image:
+    radial-gradient(circle at 50% 0%, rgba(120, 0, 0, 0.3) 0%, transparent 55%),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cg fill='none' stroke='%23550000' stroke-opacity='0.14' stroke-width='3' stroke-linecap='square'%3E%3Cpath d='M50 8 L50 92 M38 16 L22 34 L70 68 L50 86 M62 16 L78 34 L30 68 L50 86'/%3E%3C/g%3E%3C/svg%3E");
+  background-repeat: no-repeat, no-repeat;
+  background-position:
+    top center,
+    center center;
+  background-size:
+    100% 100%,
+    420px;
+  background-attachment: fixed;
+  line-height: 1.6;
+  padding: 3rem 1rem 4rem;
+}
+
+#title,
+#description {
+  text-align: center;
+  max-width: 620px;
+  margin: 0 auto;
+}
+
+/* Brand of Sacrifice emblem above the title */
+#title::before {
+  content: "";
+  display: block;
+  width: 54px;
+  height: 54px;
+  margin: 0 auto 1rem;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cg fill='none' stroke='%23c40000' stroke-width='5' stroke-linecap='square' stroke-linejoin='miter'%3E%3Cpath d='M50 8 L50 92 M38 16 L22 34 L70 68 L50 86 M62 16 L78 34 L30 68 L50 86'/%3E%3C/g%3E%3C/svg%3E")
+    no-repeat center / contain;
+  filter: drop-shadow(0 0 10px var(--crimson-glow));
+}
+
+#title {
+  font-family: "Cinzel", serif;
+  font-size: 2.2rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--bone-white);
+  text-shadow: 0 2px 14px rgba(184, 0, 0, 0.55);
+  margin-bottom: 0.5rem;
+}
+
+#description {
+  color: var(--ash-gray);
+  font-style: italic;
+  font-size: 1.15rem;
+  margin-bottom: 2.5rem;
+}
+
+#survey-form {
+  background-color: rgba(12, 10, 10, 0.92);
+  max-width: 620px;
+  margin: 0 auto;
+  padding: 2.5rem 2rem;
+  border: 1px solid var(--iron-border);
+  border-top: 3px solid var(--fresh-blood);
+  box-shadow:
+    0 20px 50px rgba(0, 0, 0, 0.95),
+    0 0 25px rgba(110, 0, 0, 0.2);
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+#survey-form > div {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+label,
+#survey-form p {
+  font-family: "Cinzel", serif;
+  font-size: 0.9rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--bone-white);
+}
+
+input[type="text"],
+input[type="email"],
+input[type="number"],
+select,
+textarea {
+  width: 100%;
+  padding: 0.85rem 1rem;
+  border: 1px solid var(--iron-border);
+  background-color: var(--void-black);
+  color: var(--bone-white);
+  font-family: "Crimson Text", Georgia, serif;
+  font-size: 1.05rem;
+  outline: none;
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: #544d45;
+  font-style: italic;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: var(--fresh-blood);
+  box-shadow: 0 0 12px var(--crimson-glow);
+}
+
+/* Validation: bone-white lock when valid, bleeding red when invalid */
+input:not(:placeholder-shown):valid {
+  border-color: var(--bone-white);
+}
+
+input:not(:placeholder-shown):invalid {
+  border-color: #ff1e1e;
+  box-shadow: 0 0 10px rgba(255, 30, 30, 0.5);
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+  accent-color: var(--fresh-blood);
+  margin-right: 0.5rem;
+  cursor: pointer;
+}
+
+#submit {
+  font-family: "Cinzel", serif;
+  background-color: var(--dried-blood);
+  color: var(--bone-white);
+  font-weight: 800;
+  font-size: 1rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  padding: 1rem;
+  border: 1px solid var(--fresh-blood);
+  cursor: pointer;
+  transition:
+    background-color 0.2s ease,
+    box-shadow 0.2s ease,
+    transform 0.15s ease;
+}
+
+#submit:hover {
+  background-color: var(--fresh-blood);
+  box-shadow: 0 0 24px rgba(184, 0, 0, 0.75);
+  transform: translateY(-1px);
+}
