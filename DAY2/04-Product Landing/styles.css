@@ -1,0 +1,345 @@
+@import url("https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=Inter:wght@400;500;600&display=swap");
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  background-color: #070709;
+  color: #e6e1d6;
+  line-height: 1.6;
+  background-image: radial-gradient(
+    circle at top center,
+    #1f0609 0%,
+    #070709 55%
+  );
+}
+
+/* Custom Dark-Iron Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #070709;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #3d0c11;
+  border: 1px solid #660708;
+}
+
+/* Fixed Top Header & Navbar (Test 23 + Flexbox Test 25) */
+#header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  background-color: rgba(13, 13, 17, 0.96);
+  border-bottom: 2px solid #660708;
+  padding: 12px 48px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.85);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+#header-img {
+  width: 42px;
+  height: 42px;
+  border: 1px solid #d90429;
+  object-fit: cover;
+}
+
+.brand span {
+  font-family: "Cinzel", serif;
+  font-size: 1.25rem;
+  font-weight: 800;
+  letter-spacing: 2px;
+  color: #f4f1ea;
+}
+
+#nav-bar {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
+
+.nav-link {
+  text-decoration: none;
+  color: #b5afa4;
+  font-size: 0.95rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  padding-bottom: 4px;
+  border-bottom: 2px solid transparent;
+  transition: all 0.2s ease;
+}
+
+.nav-link:hover {
+  color: #f4f1ea;
+  border-bottom: 2px solid #d90429;
+}
+
+/* Main Content Offset for Fixed Header */
+main {
+  padding-top: 90px;
+}
+
+/* Hero Section */
+#hero {
+  min-height: 75vh;
+  padding: 60px 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  border-bottom: 1px solid #1f1416;
+}
+
+#hero h1 {
+  font-family: "Cinzel", serif;
+  font-size: 2.8rem;
+  font-weight: 800;
+  letter-spacing: 2px;
+  color: #f4f1ea;
+  max-width: 800px;
+  margin-bottom: 16px;
+  text-shadow: 0 4px 20px rgba(217, 4, 41, 0.35);
+}
+
+#hero p {
+  color: #b5afa4;
+  font-size: 1.1rem;
+  max-width: 580px;
+  margin-bottom: 32px;
+}
+
+#form {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  justify-content: center;
+  width: 100%;
+  max-width: 520px;
+}
+
+#email {
+  flex: 1;
+  min-width: 260px;
+  padding: 14px 16px;
+  background-color: #0e0e13;
+  border: 1px solid #3a181c;
+  color: #f4f1ea;
+  font-size: 0.95rem;
+  outline: none;
+}
+
+#email:focus {
+  border-color: #d90429;
+}
+
+#submit {
+  padding: 14px 24px;
+  background-color: #a4161a;
+  color: #f4f1ea;
+  font-family: "Cinzel", serif;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  border: 1px solid #d90429;
+  cursor: pointer;
+  transition:
+    background-color 0.2s,
+    box-shadow 0.2s;
+}
+
+#submit:hover {
+  background-color: #d90429;
+  box-shadow: 0 0 18px rgba(217, 4, 41, 0.55);
+}
+
+/* Features Section (Flexbox Row) */
+#features {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 72px 24px;
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+  scroll-margin-top: 100px;
+}
+
+.feature-item {
+  flex: 1;
+  background-color: #0d0d11;
+  border: 1px solid #241316;
+  border-top: 3px solid #a4161a;
+  padding: 28px 24px;
+}
+
+.feature-item h2 {
+  font-family: "Cinzel", serif;
+  font-size: 1.2rem;
+  letter-spacing: 1px;
+  color: #f4f1ea;
+  margin-bottom: 12px;
+}
+
+.feature-item p {
+  color: #b5afa4;
+  font-size: 0.95rem;
+}
+
+/* Video Showcase Section */
+#showcase {
+  padding: 64px 24px;
+  text-align: center;
+  background-color: #0a0a0d;
+  border-top: 1px solid #1f1416;
+  border-bottom: 1px solid #1f1416;
+  scroll-margin-top: 100px;
+}
+
+#showcase h2 {
+  font-family: "Cinzel", serif;
+  font-size: 1.8rem;
+  letter-spacing: 2px;
+  margin-bottom: 28px;
+  color: #f4f1ea;
+}
+
+#video {
+  width: 100%;
+  max-width: 720px;
+  height: 405px;
+  border: 2px solid #660708;
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.9);
+}
+
+/* Pricing Cards Section (Flexbox Row) */
+#pricing {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 80px 24px;
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  gap: 28px;
+  scroll-margin-top: 100px;
+}
+
+.card {
+  flex: 1;
+  background-color: #0d0d11;
+  border: 1px solid #2b1417;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding-bottom: 28px;
+}
+
+.card.featured {
+  border: 2px solid #d90429;
+  box-shadow: 0 0 28px rgba(217, 4, 41, 0.2);
+}
+
+.card-header {
+  width: 100%;
+  background-color: #16090b;
+  border-bottom: 1px solid #3d0c11;
+  padding: 16px;
+  font-family: "Cinzel", serif;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  color: #f4f1ea;
+}
+
+.card.featured .card-header {
+  background-color: #660708;
+}
+
+.card h3 {
+  font-family: "Cinzel", serif;
+  font-size: 2rem;
+  color: #f4f1ea;
+  margin: 24px 0 16px;
+}
+
+.card ul {
+  list-style: none;
+  margin-bottom: 28px;
+  padding: 0 20px;
+  flex: 1;
+}
+
+.card li {
+  color: #b5afa4;
+  padding: 8px 0;
+  border-bottom: 1px solid #1a1517;
+  font-size: 0.95rem;
+}
+
+.card-btn {
+  text-decoration: none;
+  padding: 12px 32px;
+  background-color: transparent;
+  border: 1px solid #a4161a;
+  color: #f4f1ea;
+  font-family: "Cinzel", serif;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  transition: all 0.2s ease;
+}
+
+.card.featured .card-btn,
+.card-btn:hover {
+  background-color: #a4161a;
+  border-color: #d90429;
+}
+
+/* Mobile Media Query (Test 24) */
+@media (max-width: 768px) {
+  #header {
+    flex-direction: column;
+    padding: 12px 16px;
+    gap: 10px;
+  }
+
+  #nav-bar {
+    gap: 16px;
+  }
+
+  main {
+    padding-top: 125px;
+  }
+
+  #hero h1 {
+    font-size: 2rem;
+  }
+
+  #features,
+  #pricing {
+    flex-direction: column;
+  }
+
+  #video {
+    height: 240px;
+  }
+}

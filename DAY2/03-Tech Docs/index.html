@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tech Docs</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- ONE sidebar holding all 5 links -->
+    <nav id="navbar">
+      <header>CSS Flexbox Docs</header>
+      <a class="nav-link" href="#Introduction">Introduction</a>
+      <a class="nav-link" href="#Flex_Container">Flex Container</a>
+      <a class="nav-link" href="#Flex_Direction">Flex Direction</a>
+      <a class="nav-link" href="#Justify_Content">Justify Content</a>
+      <a class="nav-link" href="#Align_Items">Align Items</a>
+    </nav>
+    <main id="main-doc">
+      <section class="main-section" id="Introduction">
+        <header>Introduction</header>
+        <p>
+          CSS Flexbox is a one-dimensional layout model designed to arrange
+          items in rows or columns.
+        </p>
+        <p>
+          It makes aligning elements and distributing space inside a container
+          predictable, even when screen sizes change.
+        </p>
+        <pre><code>.box { display: flex; }</code></pre>
+        <ul>
+          <li>Works along a single axis at a time (horizontal or vertical).</li>
+          <li>Replaces older layout hacks like floats and manual margins.</li>
+        </ul>
+      </section>
+
+      <section class="main-section" id="Flex_Container">
+        <header>Flex Container</header>
+        <p>
+          To start using Flexbox, you apply display: flex to a parent element.
+          This parent becomes the flex container.
+        </p>
+        <p>
+          All direct children inside that parent automatically turn into flex
+          items.
+        </p>
+        <pre><code>.container {
+  display: flex;
+  gap: 16px;
+}</code></pre>
+        <ul>
+          <li>
+            Only direct children become flex items, not deeper nested elements.
+          </li>
+          <li>The gap property adds clean spacing between items.</li>
+        </ul>
+      </section>
+
+      <section class="main-section" id="Flex_Direction">
+        <header>Flex Direction</header>
+        <p>
+          The flex-direction property defines the main axis, which controls the
+          direction your items flow.
+        </p>
+        <p>
+          By default, Flexbox places items side-by-side in a horizontal row.
+        </p>
+        <pre><code>.container {
+  display: flex;
+  flex-direction: column;
+}</code></pre>
+        <ul>
+          <li>row: places items left to right (default).</li>
+          <li>column: stacks items top to bottom.</li>
+        </ul>
+      </section>
+
+      <section class="main-section" id="Justify_Content">
+        <header>Justify Content</header>
+        <p>
+          The justify-content property aligns flex items along the main axis.
+        </p>
+        <p>
+          It controls how extra empty space is distributed between or around
+          your items.
+        </p>
+        <pre><code>.navbar {
+  display: flex;
+  justify-content: space-between;
+}</code></pre>
+        <ul>
+          <li>center: groups all items in the middle of the container.</li>
+          <li>
+            space-between: pushes the first item to the start and the last item
+            to the end.
+          </li>
+        </ul>
+      </section>
+
+      <section class="main-section" id="Align_Items">
+        <header>Align Items</header>
+        <p>
+          The align-items property aligns flex items along the cross axis
+          (perpendicular to the main axis).
+        </p>
+        <p>
+          When flex-direction is row, align-items controls vertical alignment.
+        </p>
+        <pre><code>.navbar {
+  display: flex;
+  align-items: center;
+}</code></pre>
+        <ul>
+          <li>center: aligns items vertically in the middle.</li>
+          <li>
+            stretch: stretches items to fill the container height (default).
+          </li>
+        </ul>
+      </section>
+    </main>
+  </body>
+</html>

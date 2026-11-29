@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Eclipse Armory — Forged Iron Gear</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Fixed Top Header & Nav -->
+    <header id="header">
+      <div class="brand">
+        <img
+          id="header-img"
+          src="https://placehold.co/60x60/0d0d11/d90429.png?text=B"
+          alt="Eclipse Armory Emblem"
+        />
+        <span>ECLIPSE ARMORY</span>
+      </div>
+
+      <nav id="nav-bar">
+        <a class="nav-link" href="#features">Craftsmanship</a>
+        <a class="nav-link" href="#showcase">The Forge</a>
+        <a class="nav-link" href="#pricing">Arsenal</a>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Hero Section + Email Capture Form -->
+      <section id="hero">
+        <h1>FORGED FOR THOSE WHO STRUGGLE</h1>
+        <p>
+          Raw, unyielding iron equipment built to survive the darkest trials.
+        </p>
+
+        <form id="form" action="https://www.freecodecamp.org/email-submit">
+          <input
+            id="email"
+            type="email"
+            name="email"
+            placeholder="Enter your email for early drop access..."
+            required
+          />
+          <input id="submit" type="submit" value="ENTER THE ECLIPSE" />
+        </form>
+      </section>
+
+      <!-- Features Section -->
+      <section id="features">
+        <div class="feature-item">
+          <h2>RAW FOLDED IRON</h2>
+          <p>
+            Hand-forged high-carbon steel with zero hollow parts or weak welds.
+          </p>
+        </div>
+        <div class="feature-item">
+          <h2>ZERO COMPROMISE</h2>
+          <p>
+            Engineered for maximum load and brutal daily abuse without bending.
+          </p>
+        </div>
+        <div class="feature-item">
+          <h2>ECLIPSE TESTED</h2>
+          <p>
+            Stripped of decorative fluff—pure functional weight and sharp
+            balance.
+          </p>
+        </div>
+      </section>
+
+      <!-- Product Video Section -->
+      <section id="showcase">
+        <h2>WITNESS THE FORGE</h2>
+        <iframe
+          id="video"
+          src="https://www.youtube.com/embed/jfKfPfyJRdk"
+          title="Eclipse Armory Showcase"
+          frameborder="0"
+          allowfullscreen
+        ></iframe>
+      </section>
+
+      <!-- Pricing Cards (Flexbox Row) -->
+      <section id="pricing">
+        <div class="card">
+          <div class="card-header">STRUGGLER</div>
+          <h3>$149</h3>
+          <ul>
+            <li>Forged Iron Wrist Wraps</li>
+            <li>Heavy Steel Dip Chain</li>
+            <li>Lifetime Structural Guarantee</li>
+          </ul>
+          <a href="#hero" class="card-btn">SELECT</a>
+        </div>
+
+        <div class="card featured">
+          <div class="card-header">BLACK SWORDSMAN</div>
+          <h3>$299</h3>
+          <ul>
+            <li>Full Heavy Iron Kit</li>
+            <li>Custom Brand Engraving</li>
+            <li>Priority Forge Dispatch</li>
+          </ul>
+          <a href="#hero" class="card-btn">SELECT</a>
+        </div>
+
+        <div class="card">
+          <div class="card-header">BERSERKER</div>
+          <h3>$499</h3>
+          <ul>
+            <li>Complete Armory Collection</li>
+            <li>Numbered Collector Plate</li>
+            <li>Direct Blacksmith Support</li>
+          </ul>
+          <a href="#hero" class="card-btn">SELECT</a>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
